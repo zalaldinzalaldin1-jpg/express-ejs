@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Conditional Rendering</title>
+  <style>
+    .green {
+      color: green;
+    }
+    .red {
+      color: blue;
+    }
+  </style>
+</head>
+<body>
+
+  <h2 class="<%= score >= 80 ? 'green' : 'red' %>">
+    Sizning ballingiz: <%= score %>
+  </h2>
+
+</body>
+</html>

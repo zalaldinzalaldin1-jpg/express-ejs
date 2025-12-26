@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Management</title>
+</head>
+<body>
+
+<h1>Studentlar ro‘yxati</h1>
+
+<% if(students.length === 0) { %>
+    <p>Hozircha studentlar yo‘q</p>
+<% } else { %>
+    <ul>
+        <% students.forEach(student => { %>
+            <%
+                // Yoshga qarab rang: <18 yashil, >=18 ko‘k
+                let color = student.age < 18 ? 'green' : 'blue';
+            %>
+            <li style="color:<%= color %>">
+                <%= student.name %> - <%= student.age %> yosh
+            </li>
+        <% }) %>
+    </ul>
+<% } %>
+
+<p>Student koshish uchun URL: /add/Ism/Yosh</p>
+
+</body>
+</html>
